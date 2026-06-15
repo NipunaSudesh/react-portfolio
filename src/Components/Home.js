@@ -4,7 +4,7 @@ import { SiMongodb,SiExpress } from "react-icons/si";
 import { FaGithub } from "react-icons/fa";
 import { myProfile} from '../assets/index';
 import { motion } from "framer-motion"
-
+import { SiLaravel, SiNextdotjs } from "react-icons/si";
 export default function Home() {
 
     const iconVariants =(duration)=>({
@@ -45,12 +45,16 @@ const container =(delay)=>({
                 variants={container(0.5)}
                 initial="hidden"
                 animate="visible"
-            >Software Engineering (UG)</motion.h2>
+            >Junior Software Engineer</motion.h2>
             <motion.p
                 variants={container(1)}
                 initial="hidden"
                 animate="visible"
-            className='text-white'> Final-year Software Engineering undergraduate at the University of Kelaniya with hands-on experience developing full-stack web applications using the MERN stack, Laravel, and Vue.js. Completed an internship at Prime Technologies Global (Pvt) Ltd, contributing to real-world software development, testing, debugging, and performance improvements in production environments. Experienced in designing scalable systems, implementing secure REST APIs, and building responsive user interfaces. Passionate about data-driven technologies and modern web development, with a strong commitment to clean code, continuous learning, and delivering reliable, maintainable software solutions. Key strengths include problem-solving, adaptability, and effective collaboration within Agile teams. </motion.p>
+            className='text-white'>I am a recent Software Engineering graduate from the University of Kelaniya with hands-on experience in building full-stack web applications using MERN, Next.js, Laravel, and Vue.js.<br/>
+
+I completed an internship at Prime Technologies Global (Pvt) Ltd, where I contributed to real-world production systems by working on development, testing, debugging, and performance optimization.<br/>
+
+I am passionate about designing scalable systems, building secure REST APIs, and developing modern responsive web applications using frameworks like Next.js. I enjoy learning new technologies and solving real-world problems through clean and efficient code. </motion.p>
             {/* <motion.p
                 variants={container(1)}
                 initial="hidden"
@@ -91,7 +95,7 @@ const container =(delay)=>({
             variants={iconVariants(2.5)}
             initial="initial"
             animate="animate" className='bannerIcon'>
-                <a href='https://www.facebook.com/nipuna.sudesh/52'
+                <a href='https://web.facebook.com/nipuna.sudesh.52'
                         target="_blank"
           rel="noopener noreferrer">
                 <FaFacebook className='text-red-400'/></a>
@@ -120,20 +124,37 @@ const container =(delay)=>({
                 className='bannerIcon text-yellow-400'>
                     <FaNodeJs/>
                 </motion.span>    
-                <motion.span
+                {/* <motion.span
                         variants={iconVariants(2.5)}
                         initial="initial"
                         animate="animate"
                 className='bannerIcon'>
                     <SiExpress />
-                </motion.span>
-                <motion.span
+                </motion.span> */}
+                {/* <motion.span
                         variants={iconVariants(3)}
                         initial="initial"
                         animate="animate"
                 className='bannerIcon text-green-400'>
                     <SiMongodb/>
-                </motion.span>    
+                </motion.span>     */}
+                <motion.span
+  variants={iconVariants(3.5)}
+  initial="initial"
+  animate="animate"
+  className="bannerIcon text-red-500"
+>
+  <SiLaravel />
+</motion.span>
+
+<motion.span
+  variants={iconVariants(4)}
+  initial="initial"
+  animate="animate"
+  className="bannerIcon text-white"
+>
+  <SiNextdotjs />
+</motion.span>
             </div>      
         </motion.div>
         </div>

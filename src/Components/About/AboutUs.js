@@ -30,9 +30,11 @@ export default function AboutUs() {
       className='w-full lgl:w-2/3 flex flex-col gap-4 bg-dark p-10 rounded-[5%] bg-gradient-to-r from-[#484c56] to-[#23272b] shadow-shadowOne'>
         <div className='flex flex-col gap-7'>
           <h1 className='flex justify-center items-center mt-10 text-6xl font-bold text-white'>About Me</h1>
-          <p className='text-l tracking-wide hover:text-gray-100 duration-300 text-blue-200'>  I’m Nipuna Sudesh, a passionate Software Engineering undergraduate at the University of Kelaniya.
-  I enjoy building modern, responsive web applications and exploring new technologies.
-  This portfolio highlights my skills, projects, and growth as a developer.</p>
+          <p className='text-l tracking-wide hover:text-gray-100 duration-300 text-blue-200'>       I am a Software Engineering graduate with experience in full-stack development using MERN, Next.js, Laravel, and Vue.js.<br/>
+
+  I have worked on academic and industry projects, focusing on building responsive, scalable, and user-friendly web applications while continuously improving my technical skills.
+</p>
+
         </div>
         <div className='flex flex-col gap-4'>
           <ul className='w-full flex flex-col  md:grid md:grid-cols-3 md-gap-2 lgl:grid lgl:grid-cols-3 gap-4 text-2xl text-white '>

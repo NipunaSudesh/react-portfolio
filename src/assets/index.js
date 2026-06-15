@@ -5,6 +5,7 @@ import eCom from "./images/work-1.png";
 import contactImg from "./images/contactImg.jpg";
 import cv from "./images/CV-NipunaSudesh.pdf";
 import jobExperience from "./images/job-Experience.pdf";
+import Thesis from "./images/Thesis.pdf";
 import myProfile from "./images/myProfile.jpg"
 import tt from "./images/tt.jpg"
 import user from "./images/user.jpg"
@@ -14,17 +15,22 @@ import pickMatch from "./images/pickMatch.png"
 import weather from "./images/weather.png"
 import primelogo from "./images/primelogo.svg"
 import skinora from "./images/skinora.png"
+import hive from "./images/hive.jpeg"
+import research from "./images/research.jpg"
 
 
 
 export{
     logo,
+    research,
+    hive,
     skinora,
     my,
     eCom,
     profile,
     contactImg,
     cv,
+    Thesis,
     jobExperience,
     myProfile,
     tt,

@@ -1,5 +1,5 @@
 import React from "react";
-import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
+import { FaGithub, FaRocket, FaFilePdf } from "react-icons/fa";
 
 export default function ProjectCard({
   title,
@@ -8,62 +8,69 @@ export default function ProjectCard({
   git,
   live,
   tech = [],
+  research,
 }) {
   return (
-    <div
-      className="relative h-[480px] rounded-xl
-      bg-gradient-to-br from-[#0f172a] to-[#1e293b]
-      shadow-md hover:shadow-xl transition-all duration-300
-      overflow-hidden flex flex-col w-full"
-    >
+    <div className="group relative w-full h-[320px] rounded-lg overflow-hidden">
+
       {/* IMAGE */}
-      <div className="h-48 w-full overflow-hidden flex-shrink-0">
-        <img
-          src={src}
-          alt={title}
-          className="w-full h-full object-cover
-          transition-transform duration-300 hover:scale-105"
-        />
+      <img
+        src={src}
+        alt={title}
+        className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+      />
+
+      {/* BOTTOM PREVIEW */}
+      <div
+        className="absolute bottom-0 w-full bg-black/60 p-3
+        transition-transform duration-500
+        group-hover:-translate-y-full"
+      >
+        <h3 className="text-white font-semibold text-sm">
+          {title}
+        </h3>
+        <p className="text-gray-300 text-xs line-clamp-2">
+          {des}
+        </p>
       </div>
 
-      {/* CONTENT */}
-      <div className="px-4 py-4 flex flex-col flex-1">
-        <h3 className="text-lg font-semibold text-white mb-1">
+      {/* HOVER OVERLAY */}
+      <div
+        className="absolute inset-0 bg-black/90
+        translate-y-full group-hover:translate-y-0
+        transition-transform duration-500
+        flex flex-col justify-end p-4"
+      >
+        <h3 className="text-white font-semibold text-lg mb-2">
           {title}
         </h3>
 
-        {/* DESCRIPTION */}
-        <p
-          className="text-[13px] text-gray-300 leading-relaxed
-          max-h-[100px] overflow-y-auto pr-1"
-        >
+        <p className="text-gray-300 text-sm mb-3 max-h-[80px] overflow-y-auto">
           {des}
         </p>
 
         {/* TECH STACK */}
-        <div className="flex flex-wrap gap-1 mt-1">
-          {tech.map((item, index) => (
+        <div className="flex flex-wrap gap-1 mb-3">
+          {tech.map((item, i) => (
             <span
-              key={index}
-              className="text-[11px] px-2 py-[2px] rounded-full
-              bg-white text-designColor
-              border border-designColor/30"
+              key={i}
+              className="text-[10px] px-2 py-[2px] rounded-full bg-white text-designColor"
             >
               {item}
             </span>
           ))}
         </div>
 
-        {/* ACTION BUTTONS */}
-        <div className="flex gap-2  pt-4 absolute bottom-4 left-4 right-4">
+        {/* BUTTONS */}
+        <div className="flex gap-2">
+          
           {git && (
             <a
               href={git}
               target="_blank"
               rel="noopener noreferrer"
               className="flex-1 flex items-center justify-center gap-2
-              py-2 text-xs rounded-md bg-black/60 text-gray-200
-              hover:bg-black hover:text-designColor transition font-semibold"
+              py-2 text-xs rounded-md bg-designColor text-white hover:text-designColor hover:-translate-y-1 hover:bg-red-700"
             >
               <FaGithub />
               GitHub
@@ -76,13 +83,26 @@ export default function ProjectCard({
               target="_blank"
               rel="noopener noreferrer"
               className="flex-1 flex items-center justify-center gap-2
-              py-2 text-xs rounded-md bg-designColor text-white
-              hover:bg-designColor/80 transition font-semibold"
+              py-2 text-xs rounded-md bg-lightText text-white hover:text-designColor hover:-translate-y-1 hover:bg-blue-700"
             >
-              <FaExternalLinkAlt />
+              <FaRocket />
               Live
             </a>
           )}
+
+          {research && (
+            <a
+              href={research}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:-translate-y-1 hover:bg-green-700 flex-1 flex items-center justify-center gap-2
+              py-2 text-xs rounded-md bg-green-500 text-white hover:text-designColor"
+            >
+              <FaFilePdf />
+              Paper
+            </a>
+          )}
+
         </div>
       </div>
     </div>

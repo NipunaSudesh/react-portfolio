@@ -48,7 +48,7 @@ export default function ContectMe() {
               <div className='flex flex-col gap-1'>
                 <h3 className='text-3xl font-bold text-white mt-2'>Nipuna Sudesh</h3>
                 <p className='text-lg font-normal text-gray-300'> Junior Software Engineer</p>
-                <p className='text-base tracking-wide text-gray-200 '>Software Engineering undergraduate passionate about innovative solutions. Currently honing skills in MERN Stack, web development, and data science</p>
+                <p className='text-base tracking-wide text-gray-200 '>Software Engineering graduate passionate about innovative solutions. Currently honing skills in MERN Stack, Laravel, Next.js, Vue.js, web development, and data science.</p>
                 <p className='text-base text-gray-300 flex items-center gap-2'>Phone : <span className='text-lightText hover:underline duration-300'>+94 766521915</span></p>
                 <p className=' text-base text-gray-300 flex items-center gap-2'>Email : <span className='text-lightText hover:underline'>nipunasudesh2000@gmail.com</span></p>
               </div>
@@ -78,7 +78,7 @@ variants={iconVariants(2.5)}
 initial="initial"
 animate="animate"
 className='bannerIcon'>
-    <a href='https://www.facebook.com/nipuna.sudesh/52'>
+    <a href='https://web.facebook.com/nipuna.sudesh.52'>
     <FaFacebook className='text-red-400'/></a>
 </motion.div>
 </div>  

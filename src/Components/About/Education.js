@@ -34,9 +34,9 @@ in Software Engineering (UG)"
     initial="hidden"
     animate="visible"
     className=' flex flex-col w-auto justify-center items-center bg-gray-200 rounded-lg p-2'>
-        <h1 className='text-xl font-bold text-center '>BSc (Hons) Software Engineering (UG)</h1>
+        <h1 className='text-xl font-bold text-center '>BSc (Hons) Software Engineering </h1>
         <p className='text-gray-700 text-base'>University Of Kelaniya </p>
-        <p className='text-gray-700 text-base'>2022 - Present </p>
+        <p className='text-gray-700 text-base'>2022 - 2026 </p>
     </motion.div>
     <motion.div 
     variants={container(0.25)}
