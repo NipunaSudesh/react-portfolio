@@ -1,58 +1,93 @@
-import React from 'react'
-import AboutDetails from './AboutDetails'
-import {motion} from 'framer-motion';
+import React from 'react';
+import { motion } from 'framer-motion';
+import { FaGraduationCap, FaSchool } from 'react-icons/fa';
+
+const list = {
+  hidden: {},
+  show: { transition: { staggerChildren: 0.08 } },
+};
+const item = {
+  hidden: { opacity: 0, y: 12 },
+  show: { opacity: 1, y: 0, transition: { duration: 0.35, ease: 'easeOut' } },
+};
+
+const card =
+  'flex w-full flex-col gap-2 rounded-xl bg-black/25 p-3 ring-1 ring-white/10 transition duration-300 hover:ring-designColor/60';
+const badge =
+  'flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-designColor/15 text-lg text-designColor';
+
+const courses = [
+  'Data Structures',
+  'Algorithms',
+  'Database Systems',
+  'Web Technologies',
+  'Software Architecture',
+  'Net-Centric Applications',
+  'Data Science',
+];
+
+const grades = [
+  { subject: 'Combined Mathematics', grade: 'A' },
+  { subject: 'Chemistry', grade: 'B' },
+  { subject: 'Physics', grade: 'B' },
+];
 
 export default function Education() {
-  const container =(delay)=>({
-    hidden:{x:-100,opacity:0},
-    visible:{
-        x:0,
-        opacity:1,
-        transition:{durarion:0.5,delay:delay},
-    },
-}); 
   return (
+    <motion.div
+      variants={list}
+      initial="hidden"
+      animate="show"
+      className="flex w-full flex-wrap gap-2 "
+    >
+      {/* Degree */}
+      <motion.div variants={item} className={card}>
+        <div className="flex items-center gap-2.5">
+          <span className={badge}><FaGraduationCap /></span>
+          <div className="flex-1">
+            <h3 className="font-bold leading-tight text-white">BSc (Hons) Software Engineering</h3>
+            <p className="text-sm text-gray-300">University of Kelaniya · 2022 – 2026</p>
+          </div>
+        </div>
 
-    
-
-    <motion.div initial={{opacity:0}} animate={{opacity:1 , transition:{duration:.5}}} className="container mx-auto  ">
-      <div className="w-full flex flex-col gap-2 lgl:grid lgl:grid-cols-2 lgl:gap-2">
-        {/* <AboutDetails title="2006-2016"
-        des="Kg/Mw/Mayurapadha National School"
-        />
-        <AboutDetails title="2017-2020"
-        des="Kg/St mary's collage"
-        /> */}
-        {/* <AboutDetails title="2021-Current"
-        des="Bachelor of Science (Hons)
-in Software Engineering (UG)"
-
-        /> */}
-        
-    <motion.div 
-    variants={container(0)}
-    initial="hidden"
-    animate="visible"
-    className=' flex flex-col w-auto justify-center items-center bg-gray-200 rounded-lg p-2'>
-        <h1 className='text-xl font-bold text-center '>BSc (Hons) Software Engineering </h1>
-        <p className='text-gray-700 text-base'>University Of Kelaniya </p>
-        <p className='text-gray-700 text-base'>2022 - 2026 </p>
-    </motion.div>
-    <motion.div 
-    variants={container(0.25)}
-    initial="hidden"
-    animate="visible"
-    className=' flex flex-col w-auto justify-center items-center bg-gray-200 rounded-lg p-2'>
-        <h1 className='text-xl font-bold text-center '>G.C.E. A/L (2020) - 2484193</h1>
-        <p className='text-gray-700 text-base'>Combined Mathematics - A</p>
-        <p className='text-gray-700 text-base'>Chemistry - B </p>
-        <p className='text-gray-700 text-base'>Physics - B</p>
-        <p className='text-gray-700 text-base'>Z-Score - 1.5348</p>
-
-    </motion.div>
+        <div className="flex flex-wrap gap-1">
+          {courses.map((c) => (
+            <span
+              key={c}
+              className="rounded-full bg-black/40 px-2 py-0.5 text-xs text-gray-300 ring-1 ring-white/10"
+            >
+              {c}
+            </span>
+          ))}
         </div>
       </motion.div>
 
+      {/* A/L */}
+      <motion.div variants={item} className={card}>
+        <div className="flex items-center gap-2.5 ">
+          <span className={badge}><FaSchool /></span>
+          <div className="flex-1">
+            <h3 className="font-bold leading-tight text-white">G.C.E. A/L (2020) · 2484193</h3>
+            <p className="text-sm text-gray-300">St. Mary's College, Kegalle</p>
+          </div>
+        </div>
 
-  )
+        <ul className="grid grid-cols-2 gap-2 ">
+          {grades.map(({ subject, grade }) => (
+            <li
+              key={subject}
+              className="flex items-center justify-between rounded-lg bg-black/30 px-2.5 py-1 text-sm"
+            >
+              <span className="text-gray-200">{subject}</span>
+              <span className="font-bold text-designColor">{grade}</span>
+            </li>
+          ))}
+          <li className="flex items-center justify-between rounded-lg bg-black/30 px-2.5 py-1 text-sm">
+            <span className="text-gray-200">Z-Score</span>
+            <span className="font-bold text-white">1.5348</span>
+          </li>
+        </ul>
+      </motion.div>
+    </motion.div>
+  );
 }

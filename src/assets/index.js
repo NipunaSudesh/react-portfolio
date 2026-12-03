@@ -17,6 +17,8 @@ import primelogo from "./images/primelogo.svg"
 import skinora from "./images/skinora.png"
 import hive from "./images/hive.jpeg"
 import research from "./images/research.jpg"
+import nexaWeather from "./images/logo-dark.png"
+import lankaPulse from "./images/LP_Logo.png"
 
 
 
@@ -39,5 +41,7 @@ export{
     mobile,
     pickMatch,
     weather,
-    primelogo
+    primelogo,
+    lankaPulse,
+    nexaWeather
 };
